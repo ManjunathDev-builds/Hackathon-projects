@@ -31,3 +31,12 @@ Development Progress
 Results and Experience
 
 To be updated after the hackathon.
+Team Members
+
+1. Manjunath Pujari
+2. Gagan G Raikar
+3. Tanuja S
+
+Team Goal
+
+To collaborate, explore innovative solutions and develop a practical project during CODE BHARAT 2026.
